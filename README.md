@@ -40,7 +40,6 @@ I'm Azrul I, a Computer Science & Engineering (AI & ML) student at Arunai Engine
 | [**AI Email Classifier**](https://github.com/azrul005/AI-Email-Classifier) | Python project exploring email classification and inference. |
 | [**School Website**](https://github.com/azrul005/School_Project) | Multi-page website built with HTML, CSS and JavaScript. |
 | [**Weather Web App**](https://github.com/azrul005/weather) | Browser-based weather application. |
-| [**YouTube Web Project**](https://github.com/azrul005/youtube) | Front-end HTML practice project. |
 
 *The Civic AI and SQL Generator repositories are not yet published on this account.*
 
